@@ -1,0 +1,32 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0b1226;color:#e8ecf8}
+.app-shell{display:flex;min-height:100vh}
+.sidebar{width:270px;flex-shrink:0;background:#101b35;padding:28px 20px;display:flex;flex-direction:column;gap:10px;border-right:1px solid #22315c}
+.brand-mark{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#3b82f6,#06b6d4);display:grid;place-items:center;font-weight:800;font-size:20px}
+.brand-name{font-weight:800;letter-spacing:1px;margin-top:6px}.brand-sub{font-size:11px;letter-spacing:3px;color:#8fa3d9}
+.side-rule{height:1px;background:#22315c;margin:14px 0}.side-label{font-size:11px;letter-spacing:2px;color:#8fa3d9}
+.topic{text-align:left;background:#16244a;color:#e8ecf8;border:1px solid #22315c;padding:12px 14px;border-radius:12px;cursor:pointer;font-size:15px}
+.topic:hover{background:#1d3060}.sidebar-bottom{margin-top:auto;color:#8fa3d9;font-size:13px}
+.status-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#22c55e;margin-right:6px}
+.main{flex:1;display:flex;flex-direction:column;max-width:900px;margin:0 auto;width:100%;padding:0 20px}
+.topbar{display:flex;justify-content:space-between;padding:18px 0;color:#8fa3d9;font-size:12px;letter-spacing:2px}
+.mobile-brand{display:none;color:#e8ecf8;font-weight:700;letter-spacing:1px}
+.welcome{text-align:center;padding:48px 10px 24px}.detective-icon{font-size:52px}
+.eyebrow{letter-spacing:3px;font-size:11px;color:#38bdf8}.welcome h1{font-size:40px;margin:10px 0}.welcome h1 span{color:#38bdf8}
+.welcome-copy{color:#aab8dd;max-width:560px;margin:0 auto;line-height:1.6}
+.suggestions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.suggestion{background:#16244a;color:#e8ecf8;border:1px solid #2a3d75;padding:11px 16px;border-radius:999px;cursor:pointer}
+.suggestion:hover{background:#1d3060}
+.chat-area{flex:1;display:flex;flex-direction:column;gap:14px;padding:16px 0}
+.msg{max-width:82%;padding:14px 16px;border-radius:16px;line-height:1.65;white-space:pre-wrap;word-wrap:break-word}
+.msg.user{align-self:flex-end;background:#2563eb;border-bottom-right-radius:4px}
+.msg.assistant{align-self:flex-start;background:#16244a;border:1px solid #22315c;border-bottom-left-radius:4px}
+.msg.error{background:#3b1620;border-color:#7f1d2d}
+.typing{color:#8fa3d9;font-style:italic}
+.composer{display:flex;gap:10px;padding:14px 0 6px;position:sticky;bottom:0;background:#0b1226}
+#messageInput{flex:1;resize:none;background:#101b35;border:1px solid #2a3d75;color:#e8ecf8;border-radius:14px;padding:14px;font:inherit;max-height:140px}
+#sendButton{width:52px;border:none;border-radius:14px;background:#2563eb;color:#fff;font-size:19px;cursor:pointer}
+#sendButton:disabled{opacity:.5;cursor:wait}
+.disclaimer{text-align:center;color:#64748b;font-size:12px;padding-bottom:14px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:720px){.sidebar{display:none}.mobile-brand{display:block}.welcome h1{font-size:30px}.msg{max-width:92%}}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b35">
+  <title>Conan Health – Thám tử sức khỏe</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-mark">CH</div>
+      <div>
+        <div class="brand-name">CONAN HEALTH</div>
+        <div class="brand-sub">THÁM TỬ SỨC KHỎE</div>
+      </div>
+      <div class="side-rule"></div>
+      <p class="side-label">HỒ SƠ ĐIỀU TRA</p>
+      <button class="topic" data-prompt="Làm thế nào để có chế độ ăn uống lành mạnh?">🥗 Dinh dưỡng</button>
+      <button class="topic" data-prompt="Tại sao chúng ta cần ngủ đủ giấc?">🌙 Giấc ngủ</button>
+      <button class="topic" data-prompt="Làm thế nào để vận động an toàn và đều đặn?">🏃 Vận động</button>
+      <button class="topic" data-prompt="Làm thế nào để chăm sóc sức khỏe tinh thần?">🧠 Sức khỏe tinh thần</button>
+      <button class="topic" data-prompt="Làm thế nào để phòng tránh bệnh truyền nhiễm?">🦠 Phòng bệnh</button>
+      <div class="sidebar-bottom">
+        <span class="status-dot"></span> Hệ thống sẵn sàng
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand">🔎 CONAN HEALTH</div>
+        <div class="top-tag">AI HEALTH ASSISTANT</div>
+      </header>
+
+      <section class="welcome" id="welcome">
+        <div class="detective-icon">🔎</div>
+        <p class="eyebrow">PHÒNG ĐIỀU TRA SỨC KHỎE</p>
+        <h1>Xin chào, tôi là <span>Conan.</span></h1>
+        <p class="welcome-copy">Mỗi câu hỏi sức khỏe là một vụ án cần được giải mã. Hãy nhập câu hỏi, chúng ta sẽ cùng tìm hiểu bằng kiến thức khoa học.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Làm thế nào để có chế độ ăn uống lành mạnh?">🥗 Ăn uống lành mạnh</button>
+          <button class="suggestion" data-prompt="Tại sao giấc ngủ quan trọng đối với học sinh?">🌙 Tìm hiểu về giấc ngủ</button>
+          <button class="suggestion" data-prompt="Làm thế nào để xây dựng thói quen vận động tốt?">🏃 Thói quen vận động</button>
+          <button class="suggestion" data-prompt="Có những cách nào giúp giảm căng thẳng khi học tập?">🧠 Giảm căng thẳng học tập</button>
+        </div>
+      </section>
+
+      <section class="chat-area" id="chatArea" aria-live="polite"></section>
+
+      <form class="composer" id="chatForm">
+        <label class="sr-only" for="messageInput">Nhập câu hỏi sức khỏe</label>
+        <textarea id="messageInput" rows="1" maxlength="4000" placeholder="Nhập câu hỏi sức khỏe của bạn..." required></textarea>
+        <button id="sendButton" type="submit" aria-label="Gửi câu hỏi">➤</button>
+      </form>
+      <p class="disclaimer">Conan Health chỉ cung cấp thông tin giáo dục sức khỏe, không thay thế bác sĩ hoặc dịch vụ cấp cứu.</p>
+    </main>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
